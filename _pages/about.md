@@ -15,7 +15,7 @@ Welcome to my website! Currently I am a research assistant professor in Musketee
 
 ## News
 
-Dec 17, 2026: Our work On Stochastic Proximal Linesearch Methods in $\ell_p$ Geometry has been accepted by ICLR 2027! [link](https://openreview.net/pdf?id=6CoM1wmH8H)
+Dec 17, 2026: Our work On Stochastic Proximal Linesearch Methods in $\ell_p$ Geometry has been accepted by ICLR 2027! ([link](https://openreview.net/pdf?id=6CoM1wmH8H))
 
 Nov 11, 2026: Our work on Transferability of Error Bounds and the Kurdyka-Łojasiewicz Property under C1 Partial Smoothness has been submitted! The arXiv version is [here](https://arxiv.org/abs/2605.02754).
 
